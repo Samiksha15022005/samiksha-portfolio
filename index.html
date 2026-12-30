@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Samiksha Sunil Dadas — MBA student and B.Pharm graduate. Explore education, projects, skills and contact details.">
+  <title>Samiksha Sunil Dadas | Portfolio</title>
+  <style>
+    :root {
+      --bg: #0b1220;
+      --surface: #111d31;
+      --surface-2: #17263d;
+      --text: #f4f7fb;
+      --muted: #b7c4d6;
+      --accent: #67b7f7;
+      --accent-2: #a5d8ff;
+      --border: rgba(160, 190, 225, .16);
+      --max: 1080px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; scroll-padding-top: 86px; }
+    body {
+      font-family: Inter, "Segoe UI", Arial, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.7;
+    }
+    a { color: var(--accent-2); }
+    .container { width: min(var(--max), 88%); margin: auto; }
+    header {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(11, 18, 32, .94); backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav {
+      min-height: 70px; display: flex; align-items: center;
+      justify-content: space-between; gap: 22px;
+    }
+    .brand { font-weight: 800; letter-spacing: .08em; color: var(--accent); }
+    nav { display: flex; flex-wrap: wrap; gap: 17px; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .88rem; }
+    nav a:hover, nav a:focus { color: white; }
+    .hero { padding: 92px 0 76px; }
+    .hero-grid { display: grid; grid-template-columns: 1.5fr .8fr; gap: 50px; align-items: center; }
+    .eyebrow { color: var(--accent); text-transform: uppercase; letter-spacing: .17em; font-size: .78rem; font-weight: 700; }
+    h1 { font-size: clamp(2.5rem, 6vw, 4.6rem); line-height: 1.08; margin: 14px 0; letter-spacing: -.04em; }
+    .hero h2 { color: var(--accent-2); font-size: clamp(1.1rem, 2.4vw, 1.55rem); font-weight: 600; margin-bottom: 18px; }
+    .lead { max-width: 690px; color: var(--muted); font-size: 1.05rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 27px; }
+    .btn {
+      display: inline-block; padding: 11px 19px; border-radius: 8px;
+      background: #287fc2; color: white; text-decoration: none; font-weight: 650;
+      border: 1px solid #398fd0; transition: .2s;
+    }
+    .btn:hover { background: #3698df; transform: translateY(-2px); }
+    .btn.secondary { background: transparent; border-color: var(--border); color: var(--accent-2); }
+    .photo-wrap {
+      width: min(290px, 100%); aspect-ratio: 1; justify-self: center;
+      border-radius: 28px; padding: 8px; background: linear-gradient(145deg, #3b91d0, #243a5a);
+      box-shadow: 0 22px 60px rgba(0,0,0,.28);
+    }
+    .photo-wrap img {
+      width: 100%; height: 100%; display: block; object-fit: cover;
+      border-radius: 22px; background: var(--surface-2);
+    }
+    section { padding: 65px 0; border-top: 1px solid var(--border); }
+    .section-kicker { color: var(--accent); font-size: .76rem; letter-spacing: .16em; text-transform: uppercase; font-weight: 700; }
+    h2.section-title { font-size: clamp(1.8rem, 4vw, 2.5rem); margin: 5px 0 25px; }
+    .intro { color: var(--muted); max-width: 780px; margin-bottom: 22px; }
+    .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 17px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--border);
+      padding: 23px; border-radius: 14px;
+    }
+    .card h3 { font-size: 1.12rem; margin-bottom: 7px; }
+    .card p, .card li { color: var(--muted); }
+    .meta { color: var(--accent-2) !important; font-size: .9rem; margin-bottom: 8px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 10px; }
+    .chip {
+      border: 1px solid rgba(103,183,247,.28); background: rgba(103,183,247,.08);
+      color: var(--accent-2); border-radius: 999px; padding: 7px 13px; font-size: .9rem;
+    }
+    ul.clean { padding-left: 19px; margin-top: 9px; }
+    ul.clean li { margin: 5px 0; }
+    .contact-links { display: flex; flex-wrap: wrap; gap: 13px; margin-top: 18px; }
+    .contact-links a { overflow-wrap: anywhere; }
+    .note { color: #9eafc4; font-size: .86rem; margin-top: 12px; }
+    footer { border-top: 1px solid var(--border); padding: 25px 0; color: #91a2b8; text-align: center; font-size: .9rem; }
+    @media (max-width: 760px) {
+      .nav { padding: 13px 0; align-items: flex-start; flex-direction: column; }
+      nav { gap: 10px 15px; }
+      .hero { padding: 62px 0; }
+      .hero-grid { grid-template-columns: 1fr; gap: 32px; }
+      .photo-wrap { grid-row: 1; width: 205px; }
+      .grid { grid-template-columns: 1fr; }
+      section { padding: 48px 0; }
+    }
+  </style>
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#home" style="text-decoration:none">SAMIKSHA DADAS</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#education">Education</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="home" style="border-top:0">
+    <div class="container hero-grid">
+      <div>
+        <p class="eyebrow">Welcome to my portfolio</p>
+        <h1>Samiksha<br>Sunil Dadas</h1>
+        <h2>MBA Student | B.Pharm Graduate</h2>
+        <p class="lead">
+          I bring an academic foundation in pharmacy and am currently pursuing
+          management studies. I am interested in learning how people, organisations
+          and businesses work, and in building practical skills through projects,
+          collaboration and new experiences.
+        </p>
+        <div class="actions">
+          <a class="btn" href="#about">Explore My Profile</a>
+          <a class="btn secondary" href="https://www.linkedin.com/in/samiksha-dadas-93b5b42b5/" target="_blank" rel="noopener">LinkedIn Profile</a>
+        </div>
+      </div>
+      <div class="photo-wrap">
+        <!-- Upload your photograph to the repository and name it profile.jpg -->
+        <img src="profile.jpg" alt="Portrait of Samiksha Sunil Dadas"
+             onerror="this.style.display='none'; this.parentElement.style.display='grid'; this.parentElement.style.placeItems='center'; this.parentElement.innerHTML='<span style=&quot;color:#c8d8eb;text-align:center;padding:20px&quot;>Add your photo<br><small>Upload it as profile.jpg</small></span>';">
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="container">
+      <p class="section-kicker">Introduction</p>
+      <h2 class="section-title">About Me</h2>
+      <p class="intro">
+        I am Samiksha Sunil Dadas, an MBA student at S. B. Patil Institute of
+        Management, Pune, with a Bachelor of Pharmacy background. My education has
+        introduced me to both healthcare and management-related subjects. I am
+        exploring different management specialisations and looking forward to
+        discovering where my strengths and interests can make the best contribution.
+      </p>
+      <div class="grid">
+        <article class="card">
+          <h3>Academic interests</h3>
+          <p>Management, organisational behaviour, business research, healthcare and entrepreneurship.</p>
+        </article>
+        <article class="card">
+          <h3>Career direction</h3>
+          <p>Open to learning across management domains while developing professional and practical skills.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <div class="container">
+      <p class="section-kicker">Learning journey</p>
+      <h2 class="section-title">Education</h2>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">Currently pursuing</p>
+          <h3>Master of Business Administration (MBA)</h3>
+          <p>S. B. Patil Institute of Management, Pune</p>
+          <p>Specialisation: Exploring options</p>
+        </article>
+        <article class="card">
+          <p class="meta">Completed</p>
+          <h3>Bachelor of Pharmacy (B.Pharm)</h3>
+          <p>Rajarambapu College of Pharmacy, Kasegaon</p>
+          <p>Academic foundation in pharmaceutical sciences and research.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="container">
+      <p class="section-kicker">What I am developing</p>
+      <h2 class="section-title">Skills</h2>
+      <p class="intro">A growing set of academic, communication and professional skills developed through study and project work.</p>
+      <div class="chips">
+        <span class="chip">Communication</span>
+        <span class="chip">Teamwork</span>
+        <span class="chip">Research</span>
+        <span class="chip">Analytical thinking</span>
+        <span class="chip">Presentation</span>
+        <span class="chip">Organisation</span>
+        <span class="chip">Microsoft Excel — learning</span>
+        <span class="chip">Management fundamentals</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="container">
+      <p class="section-kicker">Academic work</p>
+      <h2 class="section-title">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <p class="meta">B.Pharm academic project</p>
+          <h3>Tinospora cordifolia Oral Thin Film</h3>
+          <p>
+            Formulation and evaluation of an oral thin film containing
+            Tinospora cordifolia extract, undertaken as an academic project
+            in the area of pharmaceutical formulation research.
+          </p>
+        </article>
+        <article class="card">
+          <p class="meta">MBA / Business Research Methods</p>
+          <h3>Healthcare Awareness and Treatment Modalities in India</h3>
+          <p>
+            A research proposal focused on awareness and appropriate treatment
+            modalities in India, using business research concepts such as
+            questionnaire design, sampling and data interpretation.
+          </p>
+        </article>
+        <article class="card">
+          <p class="meta">MBA coursework</p>
+          <h3>Management and Business Assignments</h3>
+          <p>
+            Academic learning and assignments in areas including organisational
+            behaviour, business analytics, entrepreneurship and management.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="container">
+      <p class="section-kicker">Professional development</p>
+      <h2 class="section-title">Experience & Activities</h2>
+      <div class="card">
+        <h3>Academic and team-based activities</h3>
+        <p>
+          Building practical exposure through academic projects, presentations,
+          research activities and collaborative assignments.
+        </p>
+        <p class="note">Add verified internship, volunteering or work experience here when available.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <div class="container">
+      <p class="section-kicker">Credentials</p>
+      <h2 class="section-title">Certifications & Achievements</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Certifications</h3>
+          <p>Add the names of courses, workshops and certificates you have completed.</p>
+        </article>
+        <article class="card">
+          <h3>Achievements</h3>
+          <p>Add academic awards, competition results, presentations or other achievements.</p>
+        </article>
+      </div>
+      <p class="note">Only list certificates and achievements you have actually earned.</p>
+    </div>
+  </section>
+
+  <section id="interests">
+    <div class="container">
+      <p class="section-kicker">Beyond academics</p>
+      <h2 class="section-title">Strengths & Interests</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Strengths</h3>
+          <ul class="clean">
+            <li>Willingness to learn</li>
+            <li>Adaptability to new subjects</li>
+            <li>Interest in research and problem-solving</li>
+            <li>Collaborative approach to academic work</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Areas of interest</h3>
+          <ul class="clean">
+            <li>Human resources and people management</li>
+            <li>Healthcare and pharmaceutical industry</li>
+            <li>Business research and analytics</li>
+            <li>Entrepreneurship and innovation</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <div class="container">
+      <p class="section-kicker">My profile</p>
+      <h2 class="section-title">Resume</h2>
+      <div class="card">
+        <p>Make your resume PDF, upload it to this repository as <strong>Samiksha_Dadas_Resume.pdf</strong>, then the button below will open it.</p>
+        <div class="actions">
+          <a class="btn" href="Samiksha_Dadas_Resume.pdf" target="_blank" rel="noopener">View / Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="container">
+      <p class="section-kicker">Let's connect</p>
+      <h2 class="section-title">Contact</h2>
+      <p class="intro">Thank you for visiting my portfolio. Feel free to connect with me for professional networking and opportunities.</p>
+      <div class="card">
+        <div class="contact-links">
+          <a href="mailto:samikshadadas@gmail.com">samikshadadas@gmail.com</a>
+          <a href="https://www.linkedin.com/in/samiksha-dadas-93b5b42b5/" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+        <p class="note">Maharashtra, India</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">© <span id="year"></span> Samiksha Sunil Dadas · Personal Portfolio</div>
+</footer>
+<script>
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
